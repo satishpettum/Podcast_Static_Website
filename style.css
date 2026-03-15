@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    font-family: Roboto;
+}
+
+.podcast-bg {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/podcasts-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    width: 100vw;
+}
+
+.podcast-bg h1 {
+    color: white;
+    padding: 20px;
+    font-weight: 400;
+}
+
+.puri-tedx-container img {
+    width: 170px;
+    height: 140px;
+}
+
+.puri-tedx-container h1 {
+    color: #151765;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 550;
+}
+
+.puri-tedx-container p {
+    color: #5a7184;
+    text-align: center;
+}
+
+.podcast-section {
+    padding: 18px;
+    cursor: pointer;
+}
+
+
+
+/*   */
+
+.each-podcast-header {
+    background-color: #151765;
+    padding: 20px;
+}
+
+.podcast-header-content {
+    padding: 10px;
+}
+
+.each-podcast-header img {
+    width: 170px;
+    height: 140px;
+}
+
+.each-podcast-header p {
+    color: white;
+    font-size: 14px;
+}
+
+.each-podcast-header h1 {
+    font-size: 23px;
+    color: white;
+}
+
+.podcast {
+    padding: 15px;
+    margin: 5px;
+}
+
+.podcast-content {
+    padding: 10px;
+}
+
+.podcast img {
+    width: 170px;
+    height: 140px;
+}
+
+.podcast h1 {
+    font-size: 18px;
+    color: #151765;
+    font-weight: 550;
+}
+
+.podcast p {
+    color: #5a7184;
+
+}
+
+.podcast span {
+    color: #5a7184;
+    font-size: 11px;
+}
+
+.button-align {
+    text-align: right;
+    padding: 15px;
+}
+
+.podcast-back-button {
+    background-color: #151765;
+    color: white;
+
+}
